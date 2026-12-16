@@ -13,7 +13,8 @@ The performance equation of a power system may be written as
 Selecting one of the buses as reference bus, we get (n-1) simultaneous equations. The bus 
 loading equations can be written as: 
 
- <img width="681" height="587" alt="4PSA1IMG" src="https://github.com/user-attachments/assets/3ad6c3db-7a5f-4832-9527-d53011800485" />
+ <img width="813" height="543" alt="image" src="https://github.com/user-attachments/assets/7461276b-3dc9-4575-a89a-0cf074190104" />
+
    
 The above equation is required formula. This equation can be solved for bus voltages in 
 iterative manner. During each iteration, we compute all the bus voltages and check for the 
