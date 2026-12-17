@@ -13,8 +13,7 @@ The performance equation of a power system may be written as
 Selecting one of the buses as reference bus, we get (n-1) simultaneous equations. The bus 
 loading equations can be written as: 
 
- <img width="813" height="543" alt="image" src="https://github.com/user-attachments/assets/7461276b-3dc9-4575-a89a-0cf074190104" />
-
+ <img width="681" height="587" alt="4PSA1IMG" src="https://github.com/user-attachments/assets/3ad6c3db-7a5f-4832-9527-d53011800485" />
    
 The above equation is required formula. This equation can be solved for bus voltages in 
 iterative manner. During each iteration, we compute all the bus voltages and check for the 
@@ -66,18 +65,21 @@ including all the complex bus voltages and all the bus angles.
 # CIRCUIT DIAGRAM:
 <img width="975" height="578" alt="image" src="https://github.com/user-attachments/assets/5cef0960-0f22-42ee-bc2a-738160808357" />
 
-# OUTPUT: 
-S.No.	Observation	Voltage (kV) / Current (A)
-1	Bus 1 Voltage	14.03 kV
-2	Bus 2 Voltage	4.16 kV
-3	Bus 3 Voltage	4.16 kV
-4	Bus 4 Voltage	4.16 kV
-5	Bus 5 Voltage	4.16 kV
-6	Source feeder current	137.6 A
-7	Transformer T1 feeder current	760.9 A
-8	Bus 3 feeder current	744.8 A
-9	Bus 5 feeder current	744.8 A
-10	Bus 4 feeder current	473.1 A
+# OUTPUT:
+| S.No. | Observation | Voltage (kV) / Current (A) |
+| :---: | :--- | :---: |
+| 1 | Bus 1 Voltage | 14.03 kV |
+| 2 | Bus 2 Voltage | 4.16 kV |
+| 3 | Bus 3 Voltage | 4.16 kV |
+| 4 | Bus 4 Voltage | 4.16 kV |
+| 5 | Bus 5 Voltage | 4.16 kV |
+| 6 | Source feeder current | 137.6 A |
+| 7 | Transformer T1 feeder current | 760.9 A |
+| 8 | Bus 3 feeder current | 744.8 A |
+| 9 | Bus 5 feeder current | 744.8 A |
+| 10 | Bus 4 feeder current | 473.1 A |
+
+<img width="975" height="578" alt="PSAEXP4" src="https://github.com/user-attachments/assets/059dbb1c-9588-4c4a-95c4-940719a5fe7a" />
 
 # CONCLUSION:
 The ETAP-supported learning activity provides students with an applied understanding of load-flow analysis and the Gauss–Seidel iterative concept. By connecting bus classification and voltage-update theory with a practical single-line network model, students can observe how system data influence bus voltages and power flows. The activity encourages analytical thinking, software familiarity, and interpretation of power-system operating conditions
